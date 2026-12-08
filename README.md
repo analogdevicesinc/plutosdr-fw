@@ -4,16 +4,22 @@ in lieu of properly edited build instructions (for now)
 
 first error:
 `export LATEST_TAG=v0.39`
+
 second error:
 `export VIVADO_VERSION=v2026.Q1`
+
 third error:
 `sudo apt install -y libmpc-dev`
+
 fourth error
 replace `26aedd8021fa939ab2f53e55904d869207265242fef7ad86aa4673e219b7cbef` with `4814915de63d975807e918df82bb86021d0e78839e8cc4116a36476d0b33180c` in `buildroot/package/ad936x_ref_cal/ad936x_ref_cal.hash`
+
 fifth error
 also patch `buildroot/package/libiio/libiio.hash` the same way
+
 sixth error
 `export ADI_IGNORE_VERSION_CHECK=1`
+
 seventh error
 patch out xsct in the makefile
 
