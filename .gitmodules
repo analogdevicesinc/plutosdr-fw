@@ -1,7 +1,3 @@
-[submodule "linux"]
-	path = linux
-	url = https://github.com/analogdevicesinc/linux
-	branch = xlnx/release/v6.12.y-2026r1
 [submodule "hdl"]
 	path = hdl
 	url = https://github.com/analogdevicesinc/hdl
@@ -18,3 +14,6 @@
 	path = buildroot
 	url = https://github.com/analogdevicesinc/buildroot.git
 	branch = adi-2026.02-y
+[submodule "linux"]
+	path = linux
+	url = https://github.com/analogdevicesinc/linux
